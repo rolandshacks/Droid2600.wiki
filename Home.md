@@ -8,22 +8,22 @@ Special support for TV devices such as the Amazon TV Stick has been built in, in
 
 ## Download Droid2600 APK
 
-- [Droid64 v1.0.0](https://github.com/rosc77/Droid64/releases/download/1.0.0/org.codewiz.droid2600-1.0.0.apk)
+- [Droid2600 v1.0.0](https://github.com/rosc77/Droid64/releases/download/1.0.0/org.codewiz.droid2600-1.0.0.apk)
 
 ## Placing ROM files
 
-Droid64 scans the following directories for ROM files / cartridges:
+Droid2600 scans the following directories for ROM files / cartridges:
 
 - Download
 - Download/droid2600
-- Download/stella
+- Download/vcs
 - Documents
 - Documents/droid2600
-- Documents/stella
+- Documents/vcs
 
-In addition, every directory is scanned for archive files "droid2600.zip" and "stella.zip" allowing to easily deploy a whole package of disks, tapes and snapshots to a device.
+In addition, every directory is scanned for archive files "droid2600.zip" and "vcs.zip" allowing to easily deploy a whole package of ROM images to a device.
 
-In case you want to quickly start downloaded games from your device without further preparation, enable the "scan ZIP files" option. If enabled, all ZIP files (not only droid2600.zip and stella.zip) will be scanned for ROMs.
+In case you want to quickly start downloaded games from your device without further preparation, enable the "scan ZIP files" option. If enabled, all ZIP files (not only droid2600.zip and vcs.zip) will be scanned for ROMs.
 
 ## Using touch screen
 
