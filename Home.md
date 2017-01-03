@@ -33,8 +33,8 @@ Using a touch input (on smartphones and tablets) allows a multitude of things:
 - right side is used as the virtual fire button
 - upper right corner is used to open the ROM selector
 - bottom right corner is used to popup the menu
-- upper left corner is used to trigger console SELECT
-- upper middle area is used to trigger console RESET
+- upper left corner is used to trigger Console Reset
+- upper middle area is used to trigger Console Select
 
 ## Using a gamepad
 
